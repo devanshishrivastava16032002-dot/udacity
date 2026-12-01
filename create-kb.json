@@ -1,0 +1,24 @@
+{
+  "name": "customer-support-kb",
+  "description": "Knowledge base for the customer support AI agent product catalog.",
+  "roleArn": "arn:aws:iam::066814589534:role/AmazonBedrockExecutionRoleForKnowledgeBaseCSAI",
+  "knowledgeBaseConfiguration": {
+    "type": "VECTOR",
+    "vectorKnowledgeBaseConfiguration": {
+      "embeddingModelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.titan-embed-text-v2:0",
+      "embeddingModelConfiguration": {
+        "bedrockEmbeddingModelConfiguration": {
+          "dimensions": 1024,
+          "embeddingDataType": "FLOAT32"
+        }
+      }
+    }
+  },
+  "storageConfiguration": {
+    "type": "S3_VECTORS",
+    "s3VectorsConfiguration": {
+      "vectorBucketArn": "arn:aws:s3vectors:us-east-1:066814589534:bucket/csai-product-vectors",
+      "indexArn": "arn:aws:s3vectors:us-east-1:066814589534:bucket/csai-product-vectors/index/csai-product-index"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+    "mcp":  {
+                "apiGateway":  {
+                                   "restApiId":  "d0acdmmpz6",
+                                   "apiGatewayToolConfiguration":  {
+                                                                       "toolOverrides":  [
+                                                                                             {
+                                                                                                 "path":  "/orders/{order_id}",
+                                                                                                 "description":  "Get a single order by ID",
+                                                                                                 "name":  "get_order",
+                                                                                                 "method":  "GET"
+                                                                                             },
+                                                                                             {
+                                                                                                 "path":  "/customers/{customer_id}/orders",
+                                                                                                 "description":  "List all orders for a customer",
+                                                                                                 "name":  "get_customer_orders",
+                                                                                                 "method":  "GET"
+                                                                                             },
+                                                                                             {
+                                                                                                 "path":  "/customers/{customer_id}",
+                                                                                                 "description":  "Get a customer profile",
+                                                                                                 "name":  "get_customer",
+                                                                                                 "method":  "GET"
+                                                                                             }
+                                                                                         ],
+                                                                       "toolFilters":  [
+                                                                                           {
+                                                                                               "methods":  [
+                                                                                                               "GET"
+                                                                                                           ],
+                                                                                               "filterPath":  "/orders/{order_id}"
+                                                                                           },
+                                                                                           {
+                                                                                               "methods":  [
+                                                                                                               "GET"
+                                                                                                           ],
+                                                                                               "filterPath":  "/customers/{customer_id}/orders"
+                                                                                           },
+                                                                                           {
+                                                                                               "methods":  [
+                                                                                                               "GET"
+                                                                                                           ],
+                                                                                               "filterPath":  "/customers/{customer_id}"
+                                                                                           }
+                                                                                       ]
+                                                                   },
+                                   "stage":  "prod"
+                               }
+            }
+}

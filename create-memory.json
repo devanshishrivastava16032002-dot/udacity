@@ -1,0 +1,26 @@
+{
+  "name": "CustomerSupportAgentMemory",
+  "description": "Persistent customer facts and preferences for the customer support AI agent.",
+  "eventExpiryDuration": 30,
+  "memoryStrategies": [
+    {
+      "semanticMemoryStrategy": {
+        "name": "CustomerFacts",
+        "description": "Extract important customer facts and support context.",
+        "namespaceTemplates": [
+          "/customers/{actorId}/facts/"
+        ]
+      }
+    },
+    {
+      "userPreferenceMemoryStrategy": {
+        "name": "CustomerPreferences",
+        "description": "Extract customer preferences and recurring requirements.",
+        "namespaceTemplates": [
+          "/customers/{actorId}/preferences/"
+        ]
+      }
+    }
+  ]
+}
+

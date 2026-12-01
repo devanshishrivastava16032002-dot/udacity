@@ -1,0 +1,41 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "S3ReadProductCatalog",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::csai-kb-066814589534-us-east-1",
+        "arn:aws:s3:::csai-kb-066814589534-us-east-1/*"
+      ]
+    },
+    {
+      "Sid": "InvokeTitanEmbeddings",
+      "Effect": "Allow",
+      "Action": [
+        "bedrock:InvokeModel"
+      ],
+      "Resource": "arn:aws:bedrock:us-east-1::foundation-model/amazon.titan-embed-text-v2:0"
+    },
+    {
+      "Sid": "S3VectorsAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3vectors:GetVectorBucket",
+        "s3vectors:GetIndex",
+        "s3vectors:PutVectors",
+        "s3vectors:GetVectors",
+        "s3vectors:QueryVectors",
+        "s3vectors:DeleteVectors"
+      ],
+      "Resource": [
+        "arn:aws:s3vectors:us-east-1:066814589534:bucket/csai-product-vectors",
+        "arn:aws:s3vectors:us-east-1:066814589534:bucket/csai-product-vectors/index/csai-product-index"
+      ]
+    }
+  ]
+}

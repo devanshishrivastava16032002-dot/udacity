@@ -1,0 +1,14 @@
+{
+  "knowledgeBaseId": "TI4FQCSO0B",
+  "name": "product-catalog-source",
+  "dataSourceConfiguration": {
+    "type": "S3",
+    "s3Configuration": {
+      "bucketArn": "arn:aws:s3:::csai-kb-066814589534-us-east-1",
+      "inclusionPrefixes": [
+        "product_catalog.txt"
+      ]
+    }
+  },
+  "dataDeletionPolicy": "RETAIN"
+}
